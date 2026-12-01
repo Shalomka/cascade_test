@@ -10,18 +10,18 @@ environment:
 dependencies:
   cascade_core:
     path: ../cascade_core
-  cloud_firestore: ^6.6.0
-  cloud_functions: ^6.3.3
-  fake_cloud_firestore: ^4.1.1
-  firebase_auth: ^6.5.4
-  firebase_auth_mocks: ^0.15.0
-  firebase_core: ^4.11.0
-  firebase_storage: ^13.4.0
-  firebase_storage_mocks: ^0.8.0
+  cloud_firestore: ^7.2.0
+  cloud_functions: ^7.1.0
+  fake_cloud_firestore: ^4.5.0
+  firebase_auth: ^7.1.0
+  firebase_auth_mocks: ^0.16.0
+  firebase_core: ^5.2.0
+  firebase_storage: ^14.1.0
+  firebase_storage_mocks: ^0.9.0
   flutter:
     sdk: flutter
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  very_good_analysis: ^10.3.0
+  very_good_analysis: ^11.1.0
